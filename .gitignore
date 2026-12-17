@@ -1,0 +1,5 @@
+/Data/
+/Result/
+/checkpoint/
+__pycache__/
+*.pyc
